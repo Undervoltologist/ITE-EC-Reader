@@ -5,7 +5,7 @@ Uses PawnIO to read and write to the EC chip.
 Install PawnIO here: https://pawnio.eu/
 .NET 8 is required for the app to run: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.23-windows-x64-installer
 
-<img width="1439" height="899" alt="image" src="https://github.com/user-attachments/assets/55adb752-b070-4662-8ac2-3e663972f45e" />
+<img width="1286" height="806" alt="image" src="https://github.com/user-attachments/assets/fdcb8c1e-69c8-4e8c-bbad-ddf6a0e38bbc" />
 
 ## Features
 
